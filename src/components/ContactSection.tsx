@@ -1,4 +1,4 @@
-import { ArrowUpRight, Mail, MapPin, MessageCircle, Phone } from 'lucide-react';
+import { ArrowUpRight, Instagram, Mail, MapPin, MessageCircle, Phone } from 'lucide-react';
 import { motion } from 'framer-motion';
 import { BUSINESS_CONFIG } from '../config/business';
 import { buildWhatsAppUrl } from '../utils/whatsapp';
@@ -157,6 +157,43 @@ export function ContactSection() {
             </ul>
           </motion.div>
         </div>
+
+        <motion.div
+          initial={{ opacity: 0, y: 16 }}
+          whileInView={{ opacity: 1, y: 0 }}
+          viewport={{ once: true, amount: 0.15 }}
+          transition={{ duration: 0.45, delay: 0.22 }}
+          className="mt-5 flex flex-col items-start justify-between gap-5 rounded-lg border border-zinc-200 bg-white p-6 sm:flex-row sm:items-center"
+        >
+          <div className="flex items-center gap-4">
+            <span className="flex h-11 w-11 shrink-0 items-center justify-center rounded-md bg-[#0A0C0F] text-amber-400">
+              <Instagram className="h-5 w-5" aria-hidden="true" />
+            </span>
+            <div>
+              <h3 className="font-display text-xl font-semibold text-zinc-950">
+                Instagram
+              </h3>
+              <p className="mt-0.5 text-sm text-zinc-600">
+                Follow{' '}
+                <span className="font-mono font-medium text-zinc-900">
+                  {BUSINESS_CONFIG.instagram.handle}
+                </span>{' '}
+                for updates from {BUSINESS_CONFIG.name}.
+              </p>
+            </div>
+          </div>
+
+          <a
+            href={BUSINESS_CONFIG.instagram.url}
+            target="_blank"
+            rel="noopener noreferrer"
+            className="inline-flex min-h-[44px] w-full shrink-0 items-center justify-center gap-2 rounded-md bg-[#0A0C0F] px-5 py-2.5 text-sm font-semibold text-white transition-colors hover:bg-amber-500 hover:text-zinc-950 focus:outline-none focus-visible:ring-2 focus-visible:ring-amber-600 sm:w-auto"
+          >
+            <Instagram className="h-4 w-4" aria-hidden="true" />
+            <span>Follow on Instagram</span>
+            <ArrowUpRight className="h-4 w-4" aria-hidden="true" />
+          </a>
+        </motion.div>
       </div>
     </section>
   );

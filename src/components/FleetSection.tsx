@@ -53,7 +53,7 @@ export function FleetSection({ onSelectVehicle }: FleetSectionProps) {
           <div
             role="tablist"
             aria-label="Filter cars by category"
-            className="flex flex-wrap gap-2"
+            className="flex shrink-0 flex-wrap gap-2"
           >
             {FILTER_TABS.map((tab) => {
               const isSelected = activeFilter === tab.key;
@@ -64,7 +64,7 @@ export function FleetSection({ onSelectVehicle }: FleetSectionProps) {
                   type="button"
                   aria-selected={isSelected}
                   onClick={() => setActiveFilter(tab.key)}
-                  className={`min-h-[44px] cursor-pointer rounded-md border px-4 py-2 text-xs font-semibold uppercase tracking-wider transition-all duration-200 focus:outline-none focus-visible:ring-2 focus-visible:ring-amber-400 ${
+                  className={`min-h-[44px] cursor-pointer whitespace-nowrap rounded-md border px-3.5 py-2 text-xs font-semibold uppercase tracking-wider transition-all duration-200 focus:outline-none focus-visible:ring-2 focus-visible:ring-amber-400 ${
                     isSelected
                       ? 'border-amber-500 bg-amber-500 text-zinc-950'
                       : 'border-white/15 bg-white/5 text-zinc-300 hover:border-white/30 hover:text-white'

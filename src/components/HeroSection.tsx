@@ -1,6 +1,7 @@
-import { ArrowRight, Car, KeyRound, MessageSquare } from 'lucide-react';
+import { ArrowRight, ArrowUpRight, Car, Instagram, KeyRound, MessageSquare } from 'lucide-react';
 import { motion } from 'framer-motion';
 import heroCarImg from '../assets/hero-car.webp';
+import { BUSINESS_CONFIG } from '../config/business';
 
 const HERO_FEATURES = [
   { label: 'Multiple Car Options', icon: Car },
@@ -121,6 +122,27 @@ export function HeroSection() {
                 </span>
               </div>
             ))}
+          </motion.div>
+
+          <motion.div
+            initial={{ opacity: 0, y: 16 }}
+            animate={{ opacity: 1, y: 0 }}
+            transition={{ duration: 0.6, delay: 0.42 }}
+            className="mt-6 pr-16 sm:pr-0"
+          >
+            <a
+              href={BUSINESS_CONFIG.instagram.url}
+              target="_blank"
+              rel="noopener noreferrer"
+              className="inline-flex min-h-[44px] items-center gap-2 whitespace-nowrap rounded-md border border-white/15 bg-white/5 px-3.5 py-2 text-xs font-medium text-zinc-200 transition-colors duration-200 hover:border-amber-400/60 hover:bg-white/10 hover:text-amber-400 focus:outline-none focus-visible:ring-2 focus-visible:ring-amber-400 sm:px-4"
+            >
+              <Instagram className="h-4 w-4 shrink-0 text-amber-400" aria-hidden="true" />
+              <span>Instagram</span>
+              <span className="font-mono text-zinc-400">
+                {BUSINESS_CONFIG.instagram.handle}
+              </span>
+              <ArrowUpRight className="h-3.5 w-3.5 shrink-0 text-zinc-400" aria-hidden="true" />
+            </a>
           </motion.div>
         </div>
       </div>

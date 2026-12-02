@@ -8,6 +8,10 @@ export const BUSINESS_CONFIG = {
   businessType: 'Self-drive car rentals',
   canonicalUrl: 'https://1goodchoicecarrental.com/',
   email: 'shharsh0011@gmail.com',
+  instagram: {
+    handle: '@good_choicecarrental',
+    url: 'https://www.instagram.com/good_choicecarrental?fqnt=MWV1NjIycHVwNDNzYw%3D%3D&utm_source=qr',
+  },
   phones: {
     primary: {
       display: '+91 9416033717',

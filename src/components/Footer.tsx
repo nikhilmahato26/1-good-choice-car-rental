@@ -1,4 +1,4 @@
-import { ArrowUpRight, Mail, MapPin, Phone } from 'lucide-react';
+import { ArrowUpRight, Instagram, Mail, MapPin, Phone } from 'lucide-react';
 import brandLogo from '../assets/brand-logo.png';
 import { BUSINESS_CONFIG, NAV_ITEMS } from '../config/business';
 import { VEHICLES } from '../data/vehicles';
@@ -50,15 +50,28 @@ export function Footer({ onSelectVehicle }: FooterProps) {
               {BUSINESS_CONFIG.tagline}
             </p>
 
-            <a
-              href={whatsappUrl}
-              target="_blank"
-              rel="noopener noreferrer"
-              className="mt-6 inline-flex min-h-[44px] items-center gap-2 rounded-md bg-amber-500 px-5 py-2.5 text-sm font-semibold text-zinc-950 transition-colors hover:bg-amber-400"
-            >
-              <span>WhatsApp Enquiry</span>
-              <ArrowUpRight className="h-4 w-4" aria-hidden="true" />
-            </a>
+            <div className="mt-6 flex flex-wrap items-center gap-3">
+              <a
+                href={whatsappUrl}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="inline-flex min-h-[44px] items-center gap-2 rounded-md bg-amber-500 px-5 py-2.5 text-sm font-semibold text-zinc-950 transition-colors hover:bg-amber-400"
+              >
+                <span>WhatsApp Enquiry</span>
+                <ArrowUpRight className="h-4 w-4" aria-hidden="true" />
+              </a>
+
+              <a
+                href={BUSINESS_CONFIG.instagram.url}
+                target="_blank"
+                rel="noopener noreferrer"
+                aria-label={`Follow ${BUSINESS_CONFIG.name} on Instagram`}
+                className="inline-flex min-h-[44px] items-center gap-2 rounded-md border border-white/15 bg-white/5 px-4 py-2.5 text-sm font-semibold text-white transition-colors hover:border-amber-400/60 hover:text-amber-400"
+              >
+                <Instagram className="h-4 w-4 text-amber-400" aria-hidden="true" />
+                <span>Instagram</span>
+              </a>
+            </div>
           </div>
 
           <div className="lg:col-span-2">
@@ -150,6 +163,17 @@ export function Footer({ onSelectVehicle }: FooterProps) {
                 >
                   <Mail className="h-4 w-4 shrink-0 text-amber-400" aria-hidden="true" />
                   <span>{BUSINESS_CONFIG.email}</span>
+                </a>
+              </li>
+              <li>
+                <a
+                  href={BUSINESS_CONFIG.instagram.url}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="flex items-center gap-2.5 text-zinc-300 transition-colors hover:text-amber-400"
+                >
+                  <Instagram className="h-4 w-4 shrink-0 text-amber-400" aria-hidden="true" />
+                  <span>{BUSINESS_CONFIG.instagram.handle}</span>
                 </a>
               </li>
               <li className="flex items-start gap-2.5 pt-1 text-zinc-400">
